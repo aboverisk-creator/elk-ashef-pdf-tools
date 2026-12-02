@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="15" fill="#17357c"/>
+<path d="M18 9h20l11 11v35H18z" fill="#fff"/>
+<path d="M38 9v12h11" fill="#cbd8ff"/>
+<path d="M25 31h17M25 38h17M25 45h12" stroke="#315eea" stroke-width="4" stroke-linecap="round"/>
+<text x="32" y="59" text-anchor="middle" font-family="Arial" font-size="7" fill="#fff">EK</text>
+</svg>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17357c">
+<meta name="description" content="ELKASHEF PDF TOOLS — أدوات مجانية لدمج وتقسيم وترتيب وتحويل وتدوير ملفات PDF مع معالجة محلية داخل المتصفح.">
+<meta property="og:title" content="ELKASHEF PDF TOOLS">
+<meta property="og:description" content="أدوات PDF مجانية، سهلة، وتركز على الخصوصية.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>ELKASHEF PDF TOOLS | أدوات المستندات</title>
+<style>
+:root{--bg:#f3f6fc;--card:#fff;--ink:#17233b;--muted:#68758b;--line:#e1e7f1;--blue:#315eea;--blue2:#eaf0ff;--green:#16845b;--red:#c13b48;--shadow:0 14px 38px #1c326015}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.65}
+header{background:linear-gradient(120deg,#122653,#315eea);color:#fff;padding:27px 18px 65px}.wrap{max-width:1180px;margin:auto;padding:0 18px}
+.brand{font-size:13px;opacity:.82}h1{font-size:clamp(27px,4vw,39px);margin:5px 0}.lead{margin:0;color:#e2eaff;max-width:720px}.secure{display:inline-flex;gap:7px;margin-top:14px;padding:6px 12px;border:1px solid #ffffff55;border-radius:30px;font-size:12px}
+main{margin-top:-35px;padding-bottom:40px}.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:18px;align-items:start}
+.sidebar,.workspace{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.sidebar{padding:12px;position:sticky;top:12px}.navbtn{width:100%;border:0;background:transparent;text-align:right;padding:11px 12px;border-radius:10px;font:inherit;color:var(--ink);cursor:pointer;margin:2px 0}.navbtn.active{background:var(--blue2);color:var(--blue);font-weight:bold}
+.workspace{padding:clamp(17px,3vw,28px);min-height:560px}.tool{display:none}.tool.active{display:block}h2{font-size:22px;margin:0 0 4px}.desc{color:var(--muted);font-size:14px;margin:0 0 19px}
+label{font-weight:bold;display:block;margin-bottom:6px}.field{margin:13px 0}input[type=file],input[type=text],input[type=number],select{width:100%;border:1px solid #cbd5e5;border-radius:10px;padding:11px;background:#fff;font:inherit;color:var(--ink)}
+input[type=file]{padding:9px}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.btn{border:0;background:var(--blue);color:white;padding:11px 18px;border-radius:10px;font:inherit;font-weight:bold;cursor:pointer;margin:6px 4px 0 0}.btn.secondary{background:var(--blue2);color:var(--blue)}.btn.danger{background:#fff0f1;color:var(--red)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.status{font-size:13px;min-height:23px;margin-top:10px}.ok{color:var(--green)}.err{color:var(--red)}.tip{font-size:12px;color:var(--muted);background:#f7f9fd;border:1px solid var(--line);padding:11px 13px;border-radius:10px;margin-top:18px}
+.drop{border:2px dashed #b7c6e1;background:#fafcff;border-radius:14px;padding:25px;text-align:center;color:var(--muted);cursor:pointer}.drop.drag{background:var(--blue2);border-color:var(--blue)}
+.previewbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:15px 0}.pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:12px}
+.page{border:1px solid var(--line);border-radius:12px;padding:8px;background:#fbfcff;cursor:grab;position:relative}.page.selected{outline:2px solid var(--blue);background:#f0f4ff}.page canvas{width:100%;height:auto;display:block;box-shadow:0 2px 8px #0001;background:white}.page small{display:block;text-align:center;color:var(--muted);margin-top:5px}.page input{position:absolute;top:9px;right:9px;width:17px;height:17px}
+.badge{display:inline-block;background:#edf7f2;color:var(--green);border-radius:20px;padding:3px 9px;font-size:11px}
+.hidden{display:none!important}footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.navbtn{font-size:13px;text-align:center;padding:9px 4px}.workspace{min-height:450px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">أدوات مستندات مجانية • خصوصية أولًا</div><h1>ELKASHEF PDF TOOLS</h1><p class="lead">كل ما تحتاجه لإدارة ملفات PDF في مكان واحد — مع معاينة الصفحات والتحكم فيها بسهولة.</p><div class="secure">🔒 معالجة محلية داخل متصفحك</div></div></header>
+<main class="wrap"><div class="layout">
+<aside class="sidebar" aria-label="قائمة الأدوات">
+<button class="navbtn active" data-tool="merge">⊕ دمج ملفات PDF</button>
+<button class="navbtn" data-tool="split">✂ تقسيم PDF</button>
+<button class="navbtn" data-tool="organize">▤ ترتيب وحذف الصفحات</button>
+<button class="navbtn" data-tool="images">▧ صور إلى PDF</button>
+<button class="navbtn" data-tool="extract">⇩ استخراج صفحات</button>
+<button class="navbtn" data-tool="rotate">↻ تدوير الصفحات</button>
+<button class="navbtn" data-tool="watermark">✎ إضافة علامة مائية</button>
+</aside>
+<section class="workspace">
+<div class="tool active" id="merge"><h2>دمج ملفات PDF</h2><p class="desc">اختر عدة ملفات وسيتم دمجها حسب ترتيب الاختيار.</p><div class="field"><label>ملفات PDF</label><input id="mergeFiles" type="file" accept=".pdf,application/pdf" multiple></div><button class="btn" id="mergeBtn">دمج وتنزيل</button><div class="status" id="mergeStatus"></div></div>
+<div class="tool" id="split"><h2>تقسيم ملف PDF</h2><p class="desc">اكتب نطاقات الصفحات، وسيُنشأ ملف ZIP يضم ملفًا لكل نطاق.</p><div class="field"><label>ملف PDF</label><input id="splitFile" type="file" accept=".pdf,application/pdf"></div><div class="field"><label>النطاقات (مثال: 1-3, 5, 8-10)</label><input id="splitRanges" type="text" placeholder="1-3, 5, 8-10"></div><button class="btn" id="splitBtn">تقسيم وتنزيل ZIP</button><div class="status" id="splitStatus"></div></div>
+<div class="tool" id="organize"><h2>معاينة الصفحات وترتيبها</h2><p class="desc">ارفع ملفًا، ثم اسحب الصفحات لتغيير ترتيبها أو حدّد صفحات واحذفها. الترتيب المعروض هو الترتيب النهائي.</p><div class="field"><label>ملف PDF</label><input id="organizeFile" type="file" accept=".pdf,application/pdf"></div><div class="previewbar"><span id="pageCount" class="badge">لم يتم تحميل ملف</span><button class="btn secondary" id="selectAll">تحديد الكل</button></div><div id="pages" class="pages"></div><button class="btn danger" id="deletePages" disabled>حذف المحدد</button><button class="btn" id="saveOrganized" disabled>حفظ PDF بالتغييرات</button><div class="status" id="organizeStatus"></div></div>
+<div class="tool" id="images"><h2>تحويل الصور إلى PDF</h2><p class="desc">كل صورة في صفحة مستقلة، مع الحفاظ على تناسب أبعادها.</p><div class="field"><label>الصور</label><input id="imageFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple></div><button class="btn" id="imagesBtn">إنشاء PDF</button><div class="status" id="imagesStatus"></div></div>
+<div class="tool" id="extract"><h2>استخراج صفحات محددة</h2><p class="desc">أنشئ ملفًا جديدًا بالصفحات التي تختارها، مع الحفاظ على ترتيب الأرقام المكتوبة.</p><div class="field"><label>ملف PDF</label><input id="extractFile" type="file" accept=".pdf,application/pdf"></div><div class="field"><label>الصفحات (مثال: 1, 4, 6-8)</label><input id="extractPages" type="text" placeholder="1, 4, 6-8"></div><button class="btn" id="extractBtn">استخراج وتنزيل</button><div class="status" id="extractStatus"></div></div>
+<div class="tool" id="rotate"><h2>تدوير الصفحات</h2><p class="desc">اترك خانة الصفحات فارغة لتدوير جميع صفحات الملف.</p><div class="field"><label>ملف PDF</label><input id="rotateFile" type="file" accept=".pdf,application/pdf"></div><div class="row"><div class="field"><label>الصفحات</label><input id="rotatePages" type="text" placeholder="2, 4-6"></div><div class="field"><label>زاوية التدوير</label><select id="rotation"><option value="90">90° مع عقارب الساعة</option><option value="180">180°</option><option value="270">270° مع عقارب الساعة</option></select></div></div><button class="btn" id="rotateBtn">تدوير وتنزيل</button><div class="status" id="rotateStatus"></div></div>
+<div class="tool" id="watermark"><h2>إضافة علامة مائية</h2><p class="desc">أضف نصًا خفيفًا إلى جميع صفحات الملف لحماية النسخة أو تعريفها.</p><div class="field"><label>ملف PDF</label><input id="waterFile" type="file" accept=".pdf,application/pdf"></div><div class="row"><div class="field"><label>نص العلامة المائية</label><input id="waterText" type="text" maxlength="80" placeholder="مثال: نسخة للمراجعة"></div><div class="field"><label>حجم الخط</label><input id="waterSize" type="number" min="10" max="100" value="34"></div></div><button class="btn" id="waterBtn">إضافة العلامة وتنزيل</button><div class="status" id="waterStatus"></div></div>
+<div class="tip">الخصوصية: تتم المعالجة على جهازك باستخدام pdf-lib وPDF.js وJSZip مفتوحة المصدر. لا يتم إرسال ملفاتك إلى خادم الموقع. تُحمّل المكتبات من CDN عند فتح الصفحة، لذلك يلزم الإنترنت أول مرة.</div>
+</section></div></main>
+<footer>ELKASHEF PDF TOOLS • أدواتك لإدارة ملفات PDF<br><a href="about.html">عن الموقع</a>　|　<a href="privacy.html">سياسة الخصوصية</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+<script>
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.navbtn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.navbtn').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.tool').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tool))});
+function msg(id,t,k=''){const e=$(id);e.textContent=t;e.className='status '+k}
+function file(id){const f=$(id).files[0];if(!f)throw Error('يرجى اختيار ملف أولًا.');return f}
+async function load(f){return PDFLib.PDFDocument.load(await f.arrayBuffer())}
+function parse(s,total){if(!s.trim())throw Error('يرجى إدخال أرقام الصفحات.');let a=[];for(const part of s.split(',')){let m=part.trim().match(/^(\d+)\s*(?:-\s*(\d+))?$/);if(!m)throw Error('صيغة الصفحات غير صحيحة.');let x=+m[1],y=+(m[2]||m[1]);if(x<1||y<x||y>total)throw Error(`رقم الصفحة خارج النطاق (1–${total}).`);for(let n=x;n<=y;n++)a.push(n-1)}return a}
+function save(bytes,name,type='application/pdf'){let u=URL.createObjectURL(new Blob([bytes],{type})),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1200)}
+async function task(btnId,statusId,fn){let b=$(btnId);b.disabled=true;msg(statusId,'جارٍ تنفيذ العملية…');try{await fn();msg(statusId,'اكتملت العملية وبدأ التنزيل.','ok')}catch(e){msg(statusId,e.message||'تعذر إكمال العملية.','err')}finally{b.disabled=false}}
+$('mergeBtn').onclick=()=>task('mergeBtn','mergeStatus',async()=>{let fs=[...$('mergeFiles').files];if(fs.length<2)throw Error('اختر ملفين PDF على الأقل.');let out=await PDFLib.PDFDocument.create();for(let f of fs){let d=await load(f);(await out.copyPages(d,d.getPageIndices())).forEach(p=>out.addPage(p))}save(await out.save(),'merged.pdf')});
+$('splitBtn').onclick=()=>task('splitBtn','splitStatus',async()=>{let d=await load(file('splitFile')),ranges=$('splitRanges').value.split(',');if(!ranges.length)throw Error('أدخل نطاقات الصفحات.');let zip=new JSZip();for(let i=0;i<ranges.length;i++){let ids=parse(ranges[i],d.getPageCount()),o=await PDFLib.PDFDocument.create();(await o.copyPages(d,ids)).forEach(p=>o.addPage(p));zip.file(`part-${i+1}.pdf`,await o.save())}save(await zip.generateAsync({type:'uint8array'}),'pdf-parts.zip','application/zip')});
+$('imagesBtn').onclick=()=>task('imagesBtn','imagesStatus',async()=>{let fs=[...$('imageFiles').files];if(!fs.length)throw Error('اختر صورة واحدة على الأقل.');let o=await PDFLib.PDFDocument.create();for(let f of fs){let b=await f.arrayBuffer(),im;if(f.type==='image/jpeg')im=await o.embedJpg(b);else if(f.type==='image/png')im=await o.embedPng(b);else{let bm=await createImageBitmap(f),c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;c.getContext('2d').drawImage(bm,0,0);let bl=await new Promise(r=>c.toBlob(r,'image/png'));im=await o.embedPng(await bl.arrayBuffer())}let scale=Math.min(560/im.width,800/im.height),w=im.width*scale,h=im.height*scale,p=o.addPage([600,840]);p.drawImage(im,{x:(600-w)/2,y:(840-h)/2,width:w,height:h})}save(await o.save(),'images.pdf')});
+$('extractBtn').onclick=()=>task('extractBtn','extractStatus',async()=>{let d=await load(file('extractFile')),ids=parse($('extractPages').value,d.getPageCount()),o=await PDFLib.PDFDocument.create();(await o.copyPages(d,ids)).forEach(p=>o.addPage(p));save(await o.save(),'extracted-pages.pdf')});
+$('rotateBtn').onclick=()=>task('rotateBtn','rotateStatus',async()=>{let d=await load(file('rotateFile')),raw=$('rotatePages').value.trim(),ids=raw?parse(raw,d.getPageCount()):d.getPageIndices(),a=+ $('rotation').value;ids.forEach(i=>{let p=d.getPage(i);p.setRotation(PDFLib.degrees((p.getRotation().angle+a)%360))});save(await d.save(),'rotated.pdf')});
+$('waterBtn').onclick=()=>task('waterBtn','waterStatus',async()=>{let d=await load(file('waterFile')),t=$('waterText').value.trim();if(!t)throw Error('اكتب نص العلامة المائية.');let size=Math.max(10,Math.min(100,+$('waterSize').value||34));d.getPages().forEach(p=>{let {width,height}=p.getSize();p.drawText(t,{x:width*.12,y:height*.48,size,color:PDFLib.rgb(.65,.68,.73),opacity:.28,rotate:PDFLib.degrees(-35),maxWidth:width*.8})});save(await d.save(),'watermarked.pdf')});
+// Page organizer: PDF.js renders previews; drag/drop changes page order.
+let sourceBytes=null,order=[],selected=new Set(),dragIndex=null;
+$('organizeFile').onchange=async()=>{try{let f=file('organizeFile');sourceBytes=await f.arrayBuffer();let pdf=await pdfjsLib.getDocument({data:sourceBytes.slice(0)}).promise;order=Array.from({length:pdf.numPages},(_,i)=>i);selected.clear();await renderPages(pdf);msg('organizeStatus','تم تحميل الملف. اسحب الصور المصغرة لإعادة ترتيبها.','ok')}catch(e){msg('organizeStatus','تعذر عرض الملف: '+e.message,'err')}};
+async function renderPages(pdf){$('pages').innerHTML='';$('pageCount').textContent=order.length+' صفحة';for(let pos=0;pos<order.length;pos++){let original=order[pos],page=await pdf.getPage(original+1),vp=page.getViewport({scale:.38}),canvas=document.createElement('canvas');canvas.width=vp.width;canvas.height=vp.height;await page.render({canvasContext:canvas.getContext('2d'),viewport:vp}).promise;let card=document.createElement('div');card.className='page';card.draggable=true;card.dataset.pos=pos;let check=document.createElement('input');check.type='checkbox';check.checked=selected.has(original);check.onchange=()=>{check.checked?selected.add(original):selected.delete(original);card.classList.toggle('selected',check.checked);$('deletePages').disabled=!selected.size};let label=document.createElement('small');label.textContent='الصفحة الأصلية '+(original+1);card.append(check,canvas,label);card.classList.toggle('selected',check.checked);card.ondragstart=()=>{dragIndex=+card.dataset.pos};card.ondragover=e=>e.preventDefault();card.ondrop=e=>{e.preventDefault();let target=+card.dataset.pos;if(dragIndex===null||dragIndex===target)return;let [m]=order.splice(dragIndex,1);order.splice(target,0,m);renderPages(pdf);};$('pages').append(card)}$('saveOrganized').disabled=false;$('deletePages').disabled=!selected.size}
+$('selectAll').onclick=()=>{if(!sourceBytes)return;selected=new Set(order);pdfjsLib.getDocument({data:sourceBytes.slice(0)}).promise.then(renderPages)};
+$('deletePages').onclick=()=>{if(!selected.size)return;order=order.filter(i=>!selected.has(i));selected.clear();pdfjsLib.getDocument({data:sourceBytes.slice(0)}).promise.then(p=>renderPages(p));msg('organizeStatus','تم حذف الصفحات من المعاينة. اضغط حفظ PDF لتصدير النسخة الجديدة.','ok')};
+$('saveOrganized').onclick=()=>task('saveOrganized','organizeStatus',async()=>{if(!sourceBytes)throw Error('حمّل ملف PDF أولًا.');if(!order.length)throw Error('لا توجد صفحات لحفظها.');let src=await PDFLib.PDFDocument.load(sourceBytes),out=await PDFLib.PDFDocument.create();(await out.copyPages(src,order)).forEach(p=>out.addPage(p));save(await out.save(),'organized.pdf')});
+</script>
+</body></html>
